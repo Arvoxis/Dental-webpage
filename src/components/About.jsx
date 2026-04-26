@@ -55,7 +55,7 @@ export default function About() {
   return (
     <section id="about" className="py-24 lg:py-32" style={{ background: 'var(--surface)' }}>
       <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 lg:items-start">
 
           {/* ─── Left Column ─── */}
           <motion.div
@@ -63,7 +63,7 @@ export default function About() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col gap-6 lg:sticky lg:top-28"
+            className="flex flex-col gap-6 static lg:sticky lg:top-28 order-2 lg:order-1"
           >
             {/* Photo with corner brackets */}
             <div className="relative corner-bracket" style={{ padding: '8px' }}>
