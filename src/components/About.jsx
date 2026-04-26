@@ -88,7 +88,7 @@ export default function About() {
           </motion.div>
 
           {/* ─── Right Column ─── */}
-          <div className="flex flex-col gap-10">
+          <div className="flex flex-col gap-10 order-1 lg:order-2">
             <motion.div {...inView(0)}>
               <span className="section-label">About Me</span>
               <h2 className="font-cormorant text-4xl lg:text-5xl font-[500] leading-tight"
