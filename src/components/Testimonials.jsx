@@ -45,8 +45,8 @@ function TestimonialCard({ quote, name, tag }) {
       style={{
         background: '#EEF4FB',
         border: '1px solid var(--border)',
-        width: '320px',
-        minWidth: '320px',
+        width: 'clamp(260px, 75vw, 320px)',
+        minWidth: 'clamp(260px, 75vw, 320px)',
       }}
     >
       <Stars />

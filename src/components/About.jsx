@@ -63,7 +63,7 @@ export default function About() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col gap-6 sticky top-28"
+            className="flex flex-col gap-6 lg:sticky lg:top-28"
           >
             {/* Photo with corner brackets */}
             <div className="relative corner-bracket" style={{ padding: '8px' }}>
@@ -145,15 +145,18 @@ export default function About() {
                     style={{ borderColor: 'var(--border)' }}>
                     <div className="w-1.5 h-1.5 rounded-full mt-2 flex-shrink-0"
                       style={{ background: 'var(--blue-light)' }} />
-                    <div className="flex-1">
+                    <div className="flex-1 min-w-0">
                       <div className="font-dm text-sm font-[500]" style={{ color: 'var(--text-primary)' }}>
                         {exp.role}
                       </div>
                       <div className="font-dm text-sm" style={{ color: 'var(--text-secondary)' }}>
                         {exp.place}
                       </div>
+                      <div className="font-dm text-xs mt-0.5 sm:hidden" style={{ color: 'var(--blue-light)' }}>
+                        {exp.period}
+                      </div>
                     </div>
-                    <div className="font-dm text-xs flex-shrink-0" style={{ color: 'var(--blue-light)' }}>
+                    <div className="font-dm text-xs flex-shrink-0 hidden sm:block" style={{ color: 'var(--blue-light)' }}>
                       {exp.period}
                     </div>
                   </div>

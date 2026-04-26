@@ -141,7 +141,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col gap-8 p-10"
+            className="flex flex-col gap-8 p-6 lg:p-10"
             style={{ background: 'var(--blue-dark)' }}
           >
             <div>
@@ -158,7 +158,7 @@ export default function Contact() {
               <ContactDetail icon="🔗">
                 <a href="https://linkedin.com/in/dr-ishika-sinha-0b554229b"
                   target="_blank" rel="noopener noreferrer"
-                  className="hover:underline" style={{ color: 'var(--blue-mist)' }}>
+                  className="hover:underline break-all" style={{ color: 'var(--blue-mist)' }}>
                   linkedin.com/in/dr-ishika-sinha-0b554229b
                 </a>
               </ContactDetail>
@@ -191,7 +191,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-            className="p-10"
+            className="p-6 lg:p-10"
             style={{ background: 'var(--surface)' }}
           >
             <AnimatePresence mode="wait">

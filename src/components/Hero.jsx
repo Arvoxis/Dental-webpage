@@ -185,7 +185,7 @@ export default function Hero() {
             initial={{ opacity: 0, x: 40 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="relative flex flex-col items-center"
+            className="relative flex flex-col items-center pb-10 lg:pb-0"
           >
             <div className="relative w-full max-w-sm mx-auto">
               <DotGrid />
@@ -224,7 +224,7 @@ export default function Hero() {
               </div>
 
               {/* Floating treatment cards */}
-              <div className="absolute -bottom-6 -left-6 z-20 animate-float">
+              <div className="hidden lg:block absolute -bottom-6 -left-6 z-20 animate-float">
                 <div className="bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-3"
                   style={{ border: '1px solid var(--border)', minWidth: '160px' }}>
                   <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
@@ -238,7 +238,7 @@ export default function Hero() {
                 </div>
               </div>
 
-              <div className="absolute -bottom-6 -right-4 z-20 animate-float-delayed animate-glow">
+              <div className="hidden lg:block absolute -bottom-6 -right-4 z-20 animate-float-delayed animate-glow">
                 <div className="bg-white rounded-2xl px-4 py-3 flex items-center gap-3"
                   style={{ border: '1px solid var(--blue-mist)', minWidth: '160px' }}>
                   <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
